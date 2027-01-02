@@ -22,7 +22,7 @@ If you use a repository with another name, the site will normally be published a
 
 ## Before publishing
 ### 1. Add your photograph
-Your latest uploaded professional photograph is included byte-for-byte as `assets/michael-sanni.png` and is displayed directly on the homepage and About page. It has not been regenerated, retouched, cropped or replaced.
+Your latest uploaded professional photograph is included byte-for-byte as `assets/michael-sanni.jpg` and is displayed directly on the homepage and About page. It has not been regenerated, retouched, cropped or replaced.
 
 ### 2. Set your email address
 Your professional email address (michaelsanni.pro@gmail.com) is already configured in the contact page and email form.
